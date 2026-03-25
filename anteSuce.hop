@@ -1,0 +1,6 @@
+dec sucessor : num -> num;
+dec antecessor : num -> num;
+
+--- sucessor n <= n + 1;
+
+--- antecessor n <= n - 1;

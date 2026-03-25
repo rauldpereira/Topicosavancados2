@@ -1,0 +1,34 @@
+uses fluxo;
+dec negativo : num -> num;
+
+--- negativo 0 <= 0;
+--- negativo n <= if n < 0 then n else 0 - n;
+
+
+dec classif : num # num -> num # num;
+--- classif ( x, y) <= if x < y
+			then (x, y) 
+			else (y, x);
+
+dec div84 : num -> truval;
+--- div84 n <= if n mod 8 = 4 then true else false;
+
+dec div84' : num -> truval;
+--- div84 n <=  n mod 8 = 4;
+
+
+dec extenso : num -> list char;
+--- extenso 0 <= "zero";
+--- extenso 1 <= "um";
+--- extenso 2 <= "dois";
+--- extenso 3 <= "tres";
+--- extenso 4 <= "quatro";
+--- extenso _ <= "valor invalido";
+
+
+dec calculadora : num # num # num -> num;
+--- calculadora (x, y, 00) <= x + y;
+--- calculadora (x, y, 01) <= x - y;
+--- calculadora (x, y, 10) <= x * y;
+--- calculadora (x, y, 11) <= x / y;
+--- calculadora (x, y, _) <= error ("entrou errado");

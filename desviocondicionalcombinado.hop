@@ -1,0 +1,9 @@
+dec par : num -> truval;
+dec impar : num -> truval;
+dec par' : num -> truval;
+
+--- par n <= if n mod 2 = 0 then true else false;
+
+--- impar n <= if n mod 2 /= 0 then true else false;
+
+--- par' n <= n mod 2 = 0;

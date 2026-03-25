@@ -1,0 +1,5 @@
+dec produto : num # num -> num;
+
+--- produto (x, 0) <= 0;
+--- produto (0, y) <= 0;
+--- produto (x, y) <= x + produto (x, y - 1);

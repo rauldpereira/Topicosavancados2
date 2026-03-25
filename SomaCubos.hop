@@ -1,0 +1,4 @@
+dec SomaCubos : num -> num;
+
+--- SomaCubos 0 <= 0;
+--- SomaCubos n <= pow (n, 3) + SomaCubos (n - 1);

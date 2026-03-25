@@ -1,0 +1,5 @@
+dec contaPares : num -> num;
+
+--- contaPares 0 <= 1;
+--- contaPares 1 <= 1;
+--- contaPares n <= if n mod 2 = 0 then contaPares (n - 1) + 1 else contaPares (n - 1);

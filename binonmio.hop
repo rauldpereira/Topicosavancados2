@@ -1,0 +1,4 @@
+dec binon : num # num -> num;
+
+--- binon (n, 0) <= 1;
+--- binon (n, k) <= if n = k then 1 else binon (n - 1, k - 1) + binon (n - 1, k);

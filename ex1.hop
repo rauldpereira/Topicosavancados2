@@ -1,0 +1,13 @@
+uses basico;
+dec c2f : num -> num;
+dec soma_com_10 : num -> num;
+dec subtrair_2 : num -> num;
+dec x_pi_em_5 : num -> num;
+
+--- c2f x <= x * 9 / 5 + 32;
+
+--- soma_com_10 x <= x + 10;
+
+--- subtrair_2 x <= x - 2;
+
+--- x_pi_em_5 x <= x * x_pi / 5;

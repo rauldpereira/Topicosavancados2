@@ -1,0 +1,3 @@
+dec media2 : num # num -> num;
+
+--- media2 (x, y) <= (x + y) / 2;
